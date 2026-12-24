@@ -1,82 +1,46 @@
-module.exports = {
-    FeatureData: [
-        {
-            img: '/assets/images/saas1/feature/1.png',
-            heading: 'Automatización',
-            layout: 'Inteligente',
-            desc: 'Conectamos tus herramientas de trabajo para crear flujos automáticos que eliminan las tareas repetitivas. Gana tiempo y enfócate en lo que realmente hace crecer tu negocio.'
-        },
-        {
-            img: '/assets/images/saas1/feature/2.png',
-            heading: 'Conexión Sin',
-            layout: 'Límites',
-            desc: 'No importa qué herramientas uses hoy, las conectamos todas. Desde tu CRM hasta tus hojas de cálculo y bases de datos, creamos un ecosistema digital donde toda la información fluye para que tu negocio funcione como un reloj.'
-        },
-        {
-            img: '/assets/images/saas1/feature/3.png',
-            heading: 'Tiempo a tu',
-            layout: 'Favor',
-            desc: 'Nuestros clientes ahorran un promedio de 40 horas a la semana. Ese es el tiempo que recuperas para dedicarte a la visión de tu negocio, no a las tareas operativas.'
-        },
-        {
-            img: '/assets/images/saas1/feature/4.png',
-            heading: 'Tecnología Abierta y',
-            layout: 'Transparente',
-            desc: 'Trabajamos con n8n, la plataforma de código abierto más potente. Esto nos permite ofrecerte soluciones transparentes, sin costos ocultos y con el máximo control sobre tus datos.'
-        },
-        {
-            img: '/assets/images/saas1/feature/5.png',
-            heading: 'Soporte de Expertos',
-            layout: 'a tu Lado',
-            desc: 'Con nuestro equipo de especialistas en n8n, no estás solo. Te acompañamos desde la consultoría inicial hasta la implementación completa para que tus soluciones funcionen a la perfección.'
-        },
-        {
-            img: '/assets/images/saas1/feature/6.png',
-            heading: 'Escalabilidad',
-            layout: 'Total',
-            desc: 'Desde pequeños negocios hasta grandes empresas. Nuestras automatizaciones crecen contigo sin limitaciones técnicas ni económicas.'
-        },
-    ],
+export const CONTACT_EMAIL = "hola@automaticamente.co";
 
-    NavData: [
-        {
-            img: '/assets/images/saas1/tab-icon/installation.png',
-            title: 'Análisis'
-        },
-        {
-            img: '/assets/images/saas1/tab-icon/001-tap.png',
-            title: 'Diseño'
-        },
-        {
-            img: '/assets/images/saas1/tab-icon/button.png',
-            title: 'Implementación'
-        },
-        {
-            img: '/assets/images/saas1/tab-icon/002-settings.png',
-            title: 'Optimización'
-        }
-    ],
+export const ChatData = [
+  { from: "client", text: "Hola, quiero agendar la revisión técnico-mecánica" },
+  { from: "bot", text: "Con gusto. ¿Es para carro o moto, y qué día te sirve?" },
+  { from: "client", text: "Carro, el viernes en la mañana" },
+  { from: "bot", text: "Listo, viernes a las 9:00 a. m. Te envío un recordatorio el día antes." },
+];
 
-    ContentData: [
-        {
-            img: '/assets/images/saas1/tab/Initializing.png',
-            title: 'Análisis',
-            desc: 'Analizamos tus necesidades específicas y procesos actuales para identificar las mejores oportunidades de automatización que generen el mayor impacto en tu negocio.'
-        },
-        {
-            img: '/assets/images/saas1/tab/Add-instant.png',
-            title: 'Diseño',
-            desc: 'Diseñamos la solución perfecta para tu negocio, creando flujos de trabajo eficientes y escalables que se adapten exactamente a tus necesidades.'
-        },
-        {
-            img: '/assets/images/saas1/tab/Configuration.png',
-            title: 'Implementación',
-            desc: 'Implementamos la solución con cuidado y precisión, asegurándonos de que cada automatización funcione perfectamente y sin interrumpir tus operaciones.'
-        },
-        {
-            img: '/assets/images/saas1/tab/Api.png',
-            title: 'Optimización',
-            desc: 'Optimizamos continuamente para asegurar resultados excepcionales, monitoreamos el rendimiento y ajustamos según sea necesario para maximizar la eficiencia.'
-        }
-    ]
-}
+export const FeatureData = [
+  { title: "Automatización inteligente", desc: "Conectamos tus herramientas de trabajo para crear flujos automáticos que eliminan las tareas repetitivas." },
+  { title: "Conexión sin límites", desc: "Desde tu CRM hasta tus hojas de cálculo y bases de datos: toda la información fluye en un solo sistema." },
+  { title: "Tiempo a tu favor", desc: "Recupera horas de tareas operativas y dedícalas a la visión de tu negocio." },
+  { title: "Tecnología abierta y transparente", desc: "Trabajamos con n8n, una plataforma de código abierto, con el máximo control sobre tus datos." },
+  { title: "Soporte de expertos a tu lado", desc: "Te acompañamos desde la consultoría inicial hasta la implementación completa." },
+  { title: "Escalabilidad total", desc: "Desde pequeños negocios hasta grandes empresas: las automatizaciones crecen contigo." },
+];
+
+export const StepData = [
+  { title: "Análisis", desc: "Analizamos tus procesos actuales para identificar las mejores oportunidades de automatización." },
+  { title: "Diseño", desc: "Creamos flujos de trabajo eficientes y escalables que se adaptan a tus necesidades." },
+  { title: "Implementación", desc: "Ponemos la solución en marcha con cuidado, sin interrumpir tus operaciones." },
+  { title: "Optimización", desc: "Monitoreamos el rendimiento y ajustamos lo necesario para mejorar la eficiencia." },
+];
+
+export const PlanData = [
+  {
+    name: "Básico", price: "800", cta: "Comenzar con Básico",
+    items: ["Hasta 3 automatizaciones simples", "5 aplicaciones integradas máximo", "Setup e implementación incluida", "Soporte por email", "Documentación básica", "1 sesión de capacitación"],
+  },
+  {
+    name: "Profesional", price: "2,500", cta: "Comenzar con Profesional", featured: true,
+    items: ["Hasta 8 automatizaciones complejas", "20 aplicaciones integradas", "APIs personalizadas incluidas", "Soporte vía WhatsApp", "Dashboard de monitoreo", "Capacitación avanzada", "3 meses de soporte incluido"],
+  },
+  {
+    name: "Enterprise", price: "7,500", cta: "Contactar ventas",
+    items: ["Automatizaciones ilimitadas", "Integraciones y APIs ilimitadas", "Infraestructura dedicada", "Soporte prioritario 24/7", "Consultor dedicado + equipo", "Desarrollo personalizado", "SLA 99.9% uptime"],
+  },
+];
+
+export const FaqData = [
+  { q: "¿Cuánto puedo ahorrar al automatizar mi negocio?", a: "Depende de tus procesos y del tiempo que hoy les dedicas. En la auditoría gratuita revisamos tu caso y te damos una estimación del ahorro y del retorno." },
+  { q: "¿Cómo es el proceso de implementación?", a: "Trabajamos en cuatro fases: análisis, diseño, implementación y optimización. El plazo depende de la complejidad; lo definimos contigo antes de empezar." },
+  { q: "¿Las automatizaciones pueden escalar con mi crecimiento?", a: "Sí. Puedes empezar con un proceso y agregar más con el tiempo. El plan Enterprise incluye infraestructura dedicada." },
+  { q: "¿Qué control tengo sobre mis datos?", a: "n8n es de código abierto y se puede alojar en infraestructura privada, así decides dónde se guarda tu información." },
+];

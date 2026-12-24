@@ -1,43 +1,25 @@
-"use client";
-import React, { useEffect } from "react";
-// import Custom Components
-import BannerSection from "../../containers/layouts/sections/automaticamente/banner";
-import FeatureSection from "../../containers/layouts/sections/automaticamente/feature";
-import BuildSection from "../../containers/layouts/sections/automaticamente/build";
-import WorkSection from "../../containers/layouts/sections/automaticamente/work";
-import PriceSection from "../../containers/layouts/sections/automaticamente/price";
-import TestimonialSection from "../../containers/layouts/sections/automaticamente/testimonial";
-import SubscribeSection from "../../containers/layouts/sections/automaticamente/subscribe";
-import FaqSection from "../../containers/layouts/sections/automaticamente/faq";
-import ClientSection from "../../containers/layouts/sections/automaticamente/client";
-import FooterSection from "../../containers/layouts/sections/automaticamente/footer";
-import Copyright from "../../containers/layouts/sections/automaticamente/copyright";
 import Header from "../../containers/common/header";
+import Banner from "../../containers/layouts/sections/automaticamente/banner";
+import Feature from "../../containers/layouts/sections/automaticamente/feature";
+import Work from "../../containers/layouts/sections/automaticamente/work";
+import Price from "../../containers/layouts/sections/automaticamente/price";
+import Faq from "../../containers/layouts/sections/automaticamente/faq";
+import Subscribe from "../../containers/layouts/sections/automaticamente/subscribe";
+import Footer from "../../containers/layouts/sections/automaticamente/footer";
 
-const Automaticamente = () => {
-  useEffect(() => {
-    document.body.style.setProperty("--primary", "#2563eb");
-    document.body.style.setProperty("--secondary", "#1e40af");
-    document.body.style.setProperty("--light", "#3b82f6");
-    document.body.style.setProperty("--dark", "#1d4ed8");
-  });
-
+export default function Automaticamente() {
   return (
-    <div>
-      <Header className="saas1" />
-      <BannerSection />
-      <FeatureSection />
-      {/* <BuildSection /> */}
-      <SubscribeSection />
-      <WorkSection />
-      <PriceSection />
-      <TestimonialSection />
-      <FaqSection />
-      <ClientSection />
-      <FooterSection />
-      <Copyright />
-    </div>
+    <>
+      <Header />
+      <main>
+        <Banner />
+        <Feature />
+        <Work />
+        <Price />
+        <Faq />
+        <Subscribe />
+      </main>
+      <Footer />
+    </>
   );
-};
-
-export default Automaticamente;
+}

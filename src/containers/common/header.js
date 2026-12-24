@@ -1,42 +1,27 @@
-import React from "react";
+"use client";
+import { useState } from "react";
 import { MENUITEMS } from "../../constant/menu";
-import { Container, Row, Col } from "reactstrap";
 
-const Header = ({ className }) => {
+export default function Header() {
+  const [open, setOpen] = useState(false);
+  const close = () => setOpen(false);
+
   return (
-    <header className={`theme-header ${className}`}>
-      <Container>
-        <Row>
-          <Col>
-            <nav className="navbar navbar-expand-lg">
-              <a className="navbar-brand" href="/">
-                <img alt="logo" src="/assets/images/logo/logo.png" className="img-fluid" />
-              </a>
-              <button 
-                className="navbar-toggler" 
-                type="button" 
-                data-bs-toggle="collapse" 
-                data-bs-target="#navbarNav"
-              >
-                <span className="navbar-toggler-icon"></span>
-              </button>
-              <div className="collapse navbar-collapse" id="navbarNav">
-                <ul className="navbar-nav ms-auto">
-                  {MENUITEMS.map((item, i) => (
-                    <li key={i} className="nav-item">
-                      <a className="nav-link" href={item.path}>
-                        {item.title}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </nav>
-          </Col>
-        </Row>
-      </Container>
+    <header className="site-header">
+      <div className="container">
+        <a className="logo" href="/">
+          <img src="/assets/images/logo/automaticamente.png" alt="Automáticamente, inicio" width="560" height="85" />
+        </a>
+        <button type="button" className="menu-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen(!open)}>
+          {open ? "Cerrar" : "Menú"}
+        </button>
+        <nav id="site-nav" aria-label="Principal" className={`site-nav${open ? " is-open" : ""}`}>
+          {MENUITEMS.map((item) => (
+            <a key={item.path} href={item.path} onClick={close}>{item.title}</a>
+          ))}
+          <a className="btn" href="/#contacto" onClick={close}>Consulta gratuita</a>
+        </nav>
+      </div>
     </header>
   );
-};
-
-export default Header;
+}

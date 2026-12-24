@@ -27,17 +27,8 @@ This project has been streamlined from a multi-layout template to a focused sing
 ### Key Directories
 
 - `src/app/(MainBody)/page.jsx` - **Main landing page** (root route)
-- `src/containers/layouts/sections/automaticamente/` - **Landing page sections**:
-  - `banner.js` - Hero section with value proposition
-  - `feature.js` - 6 key automation benefits
-  - `build.js` - 3-slide capabilities showcase
-  - `work.js` - 4-step process (Análisis → Diseño → Implementación → Optimización)
-  - `price.js` - 3-tier pricing (Consultoría, Starter, Enterprise)
-  - `testimonial.js` - Client testimonials with video
-  - `subscribe.js` - Contact/lead capture form
-  - `faq.js` - Common automation questions
-  - `client.js` - Integration logos slider
-  - `footer.js` & `copyright.js` - Footer sections
+- `src/containers/layouts/sections/automaticamente/` - **Landing page sections**: `banner.js`, `feature.js`, `work.js`, `price.js`, `faq.js`, `subscribe.js` (contact form, opens a mailto), `footer.js`
+  - `build.js`, `testimonial.js` and `client.js` are old template sections, not used
 
 - `src/database/layouts/automaticamente/database.js` - **Content data** for components
 - `src/constant/menu.js` - **Navigation menu** with anchor links to sections
@@ -45,42 +36,28 @@ This project has been streamlined from a multi-layout template to a focused sing
 
 ### Navigation Structure
 
-Single-page navigation with smooth scrolling to sections:
-- Inicio (/)
-- Servicios (#feature)
-- Proceso (#proceso)
-- Precios (#precios)
-- Testimonios (#testimonios)
-- FAQ (#faq)
-- Contacto (#contacto)
+Single-page navigation with smooth scrolling to sections: Servicios (#servicios), Proceso (#proceso), Precios (#precios), Preguntas (#faq), Consulta gratuita (#contacto)
 
 ### Content & Copy
 
 **Target Market**: Spanish-speaking businesses looking to automate processes
 **Value Propositions**:
-- Save 40 hours weekly through automation
 - n8n open-source platform (no vendor lock-in)
 - 300+ app integrations
 - Expert consultation and implementation
 
-**Pricing Strategy**:
-- Free consultation to reduce friction
-- Starter plan: $1,500/month (up to 5 automations)
-- Enterprise: $5,000/month (unlimited)
+**Pricing**: Básico $800, Profesional $2,500 and Enterprise $7,500 per month (`PlanData` in `database.js`)
 
 ### Styling
 
-- **Bootstrap 5** with custom SCSS
-- **Blue color scheme** (#2563eb) representing trust/technology
-- **Responsive design** optimized for mobile and desktop
-- **Interactive elements**: sliders, accordions, video modals
+- **Read `STYLE_GUIDE.md` before any visual change.** Theme "Blanco limpio": white, light gray and black
+- All styles and design tokens are in `src/styles/site.css`; the Unice template SCSS in `public/assets/scss` is no longer loaded
 
 ### Technical Features
 
 - **Static generation** - Fast loading, SEO optimized
-- **Client-side components** - Interactive features with react-slick, reactstrap
+- **Client components** - only the header (mobile menu) and contact form
 - **Path aliases** - `@/*` maps to `src/*`
-- **NoSsr wrapper** - Handles SSR issues with interactive components
 
 ### Deployment
 
@@ -95,5 +72,5 @@ Optimized for production deployment:
 When updating content:
 1. **Text/Copy**: Modify `src/database/layouts/automaticamente/database.js`
 2. **Navigation**: Update `src/constant/menu.js`
-3. **Pricing**: Edit pricing data in `src/containers/layouts/sections/automaticamente/price.js`
+3. **Pricing**: Edit `PlanData` in `src/database/layouts/automaticamente/database.js`
 4. **Contact Info**: Update footer and contact sections accordingly
